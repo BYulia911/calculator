@@ -1,0 +1,12 @@
+body {
+    background-color: #292929;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.is {
+    grid-column: span 2;
+}
