@@ -1,12 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
 body {
-    background-color: #292929;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator, input {
+    background-color: #363636;
+}
+
+body, button, input, .d {
+    font-family: "Manrope", sans-serif;
+}
+
+.calculator {
+    width: 320px;
+    padding: 20px;
+    border-radius: 30px;
 }
 
 .buttons {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
+    gap: 10px; 
+}
+
+button {
+    height: 70px;
+    border-radius: 35px;
+    background-color: #4a4a4a;
+    font-size: 30px;
+    font-weight: 500;
+    margin: 0;
+    color: #ebebeb;
+    border: none;
+    text-align: center;
+}
+
+input {
+    width: 97%;
+    color: #ebebeb;
+    border: none;
+    outline: none;
+    height: 70px;
+    font-size: 40px;
+    font-weight: 500;
+    margin-left: 5px;
+    text-align: right;
+}
+
+.d {
+    background-color: #bdc8ff;
+    color: #292929;
+    font-weight: 900;
 }
 
 .is {
     grid-column: span 2;
+    background-color: #ebebeb;
+    font-weight: 900;
+    color: #292929;
 }
